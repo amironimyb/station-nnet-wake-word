@@ -1,0 +1,7 @@
+work/
+__pycache__/
+*.nnet
+*.pt
+*.wav
+*.onnx
+*.onnx.json
